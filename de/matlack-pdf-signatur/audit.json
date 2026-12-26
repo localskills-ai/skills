@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "skill": {
+    "name": "matlack-pdf-signatur",
+    "version": "1.0.0"
+  },
+  "auditedAt": "2026-12-26T08:34:42.576Z",
+  "validator": {
+    "name": "localskills-validate",
+    "version": "0.3.0"
+  },
+  "result": "pass",
+  "checks": [
+    "required-files",
+    "schema",
+    "permissions-scope",
+    "prompt-injection",
+    "malicious-code",
+    "undeclared-network",
+    "remote-exec",
+    "persistence",
+    "sensitive-paths"
+  ],
+  "errors": [],
+  "warnings": [],
+  "hashes": {
+    "CHANGELOG.md": "sha256:c75bd33201975b8f2f541c5caa65bac4214e4fab4b25adaec69bad5ecb67299c",
+    "LICENSE": "sha256:7e6f863fb4f95aa6f53e4961dd716957d2ecb44818b71a588101db3debfc809b",
+    "README.md": "sha256:65a231ee62a845b114e013bc38f3b79676be467ff0d08ba89960ac9ee131c135",
+    "SKILL.md": "sha256:bf34b1be7493e9187b95a334ab2f2d52a3ebb2c9426b745d6973a1fb6bace156",
+    "examples/01-angebot.md": "sha256:23df1e75126a1a29f0121ef09a349c5a975028186fddd577213ac3d781d941af",
+    "examples/02-reihenfolge.md": "sha256:b2d6710f34051b82907215b3e27717ab7fc68d8b3375f1b4403ef80ef536ee93",
+    "examples/03-signaturform.md": "sha256:f8d4d0f3dfe13a4f705aa9e5ea587698292d634138b570190e51650e1f5a6ac6",
+    "skill.json": "sha256:f47fb675f03747d700318567436cb7679612ee8988c1458486e5bc310e73dcae"
+  }
+}

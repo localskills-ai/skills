@@ -1,0 +1,20 @@
+{
+  "name": "matlack-pdf-signatur",
+  "displayName": "PDF zur Unterschrift vorbereiten mit Matlack",
+  "version": "1.0.0",
+  "description": "Erstellt eine deutsche Prüfliste und einen Nachrichtentwurf für die manuelle PDF-Signaturanfrage in Matlack.",
+  "creator": {
+    "username": "ankurmans",
+    "displayName": "Matlack",
+    "url": "https://matlack.io"
+  },
+  "license": "MIT",
+  "regions": ["de"],
+  "categories": ["business", "utilities"],
+  "tags": ["pdf", "signatur", "deutsch", "matlack"],
+  "compatibility": {"claude-code": ">=1.0.0"},
+  "permissions": {"fileSystem": [], "network": [], "shell": false},
+  "pricing": {"model": "free", "price": 0, "currency": "EUR"},
+  "safetyLevel": "low",
+  "executionModel": "draft-only"
+}
